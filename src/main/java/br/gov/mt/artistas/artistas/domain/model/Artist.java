@@ -30,7 +30,7 @@ public class Artist {
     public Artist() {
     }
 
-    // Você também pode adicionar getters e setters para seguir as convenções de JavaBeans
+
     public UUID getId() {
         return id;
     }
@@ -38,4 +38,14 @@ public class Artist {
     public void setId(UUID id) {
         this.id = id;
     }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public ArtistType getTpo() {
+        return tipo;
+    }
+
 }
+
